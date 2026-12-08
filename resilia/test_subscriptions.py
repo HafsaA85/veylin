@@ -29,7 +29,7 @@ class UserSubscriptionTest(TestCase):
         self.sub.has_used_trial = True
         self.sub.save()
 
-        trial_days = 0 if self.sub.has_used_trial else 7
+        trial_days = 0 if self.sub.has_used_trial else 60
 
         self.assertEqual(trial_days, 0)
 

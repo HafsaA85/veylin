@@ -863,7 +863,7 @@ def create_checkout_session(request):
     if sub.has_used_trial:
         trial_period_days = 0
     else:
-        trial_period_days = 7
+        trial_period_days = 60
 
     session = stripe.checkout.Session.create(
         payment_method_types=["card"],
